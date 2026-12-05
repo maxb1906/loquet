@@ -1,6 +1,6 @@
 # Loquet
 
-*Suite Casse — nom provisoire.* Diagnostic « je n'arrive pas à me connecter » : appartenance au domaine et à Entra ID (dsregcmd), canal sécurisé et contrôleur de domaine (nltest), décalage d'horloge avec le DC (Kerberos), événements Netlogon, verrouillages de compte (4740) et échecs de connexion (4625) avec leur origine, profils temporaires ou en double (`.bak`), Windows Hello (TPM, service biométrique, erreurs), identifiants Windows enregistrés susceptibles de porter un ancien mot de passe (noms seulement).
+*Suite Casse.* Diagnostic « je n'arrive pas à me connecter » : appartenance au domaine et à Entra ID (dsregcmd), canal sécurisé et contrôleur de domaine (nltest), décalage d'horloge avec le DC (Kerberos), événements Netlogon, verrouillages de compte (4740) et échecs de connexion (4625) avec leur origine, profils temporaires ou en double (`.bak`), Windows Hello (TPM, service biométrique, erreurs), identifiants Windows enregistrés susceptibles de porter un ancien mot de passe (noms seulement).
 
 ```
 loquet                    interface graphique
