@@ -2,7 +2,7 @@ module github.com/maxb1906/loquet
 
 go 1.27.4
 
-require github.com/maxb1906/socle/v2 v2.0.0
+require github.com/maxb1906/socle/v2 v2.1.0
 
 require (
 	git.sr.ht/~jackmordaunt/go-toast/v2 v2.0.3 // indirect
@@ -36,5 +36,3 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
-
-replace github.com/maxb1906/socle/v2 => ../../socle
